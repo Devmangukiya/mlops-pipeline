@@ -13,12 +13,6 @@ raw data to a deployed prediction service.
 It is designed with **production-readiness** in mind, following clean code
 structure and modular design principles.
 
-The project can be used as:
-- A learning reference for ML systems
-- A portfolio project for ML / Data Scientist roles
-- A base template for real-world ML applications
-
----
 
 ## 🧠 Key Features
 
